@@ -1,0 +1,159 @@
+
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* ===========================
+   Header
+=========================== */
+
+.header {
+    max-width: 1400px;
+    min-height: 80px;
+
+    margin: 0 auto;
+    padding: 24px 52px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.right-side {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+}
+
+/* ===========================
+   Logo
+=========================== */
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    text-decoration: none;
+    color: var(--text-color);
+
+    font-family: var(--font-heading);
+    font-size: 2rem;
+    font-weight: 700;
+}
+
+.logo img {
+    width: 52px;
+    height: 52px;
+}
+
+/* ===========================
+   Navigation
+=========================== */
+
+.nav {
+    display: flex;
+    gap: 32px;
+    margin-right: 24px;
+}
+
+.nav a {
+
+    position: relative;
+
+    text-decoration: none;
+    color: var(--text-color);
+
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+
+    transition: var(--transition);
+
+}
+
+.nav a:hover {
+
+    color: var(--nav-hover);
+
+    text-shadow: 0 0 12px var(--shadow-nav);
+
+    transform: translateY(2px);
+
+}
+
+.nav a::after {
+
+    content: "";
+
+    position: absolute;
+
+    left: 50%;
+    bottom: -6px;
+
+    transform: translateX(-50%);
+
+    width: 0;
+    height: 2px;
+
+    background: var(--primary);
+
+    transition: width .3s ease;
+
+}
+
+.nav a:hover::after {
+
+    width: 100%;
+
+}
+
+/* ===========================
+   Download Button
+=========================== */
+
+.download-btn {
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 16px 32px;
+
+    border-radius: 14px;
+
+    text-decoration: none;
+
+    color: var(--text-color);
+
+    font-family: var(--font-body);
+    font-weight: 600;
+
+    background: linear-gradient(
+        135deg,
+        var(--primary),
+        var(--primary-light)
+    );
+
+    box-shadow: 0 8px 20px var(--shadow-btn);
+
+    transition: var(--transition);
+
+}
+
+.download-btn:hover {
+
+    transform: scale(1.05);
+
+    background: linear-gradient(
+        135deg,
+        var(--primary-hover),
+        var(--primary-hover-light)
+    );
+
+    box-shadow: 0 16px 40px var(--shadow-btn-hover);
+
+}

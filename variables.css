@@ -1,0 +1,52 @@
+:root {
+
+    /* ===========================
+       Fonts
+    =========================== */
+
+    --font-heading: "Outfit", sans-serif;
+
+    --font-body: "Inter", sans-serif;
+
+    --font-number: "Space Grotesk", sans-serif;
+
+    --font-code: "JetBrains Mono", monospace;
+
+
+    /* ===========================
+       Colors
+    =========================== */
+
+    --bg-color: #01060d;
+
+    --text-color: #ffffff;
+
+    --primary: #6D5EF9;
+
+    --primary-light: #8B7BFF;
+
+    --primary-hover: #7B70FF;
+
+    --primary-hover-light: #A393FF;
+
+    --nav-hover: #7C6BFF;
+
+
+    /* ===========================
+       Shadows
+    =========================== */
+
+    --shadow-nav: rgba(109,94,249,.7);
+
+    --shadow-btn: rgba(109,94,249,.35);
+
+    --shadow-btn-hover: rgba(109,94,249,.55);
+
+
+    /* ===========================
+       Transition
+    =========================== */
+
+    --transition: all .25s ease;
+
+}
